@@ -1,186 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home - Magesh</title>
-
+<title>Home</title>
 <style>
-
-body{
-margin:0;
-font-family:Arial;
-background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
-color:white;
-}
-
-nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:20px 50px;
-background:rgba(255,255,255,.08);
-}
-
-.logo{
-font-size:28px;
-font-weight:bold;
-color:#38bdf8;
-}
-
-.menu a{
-text-decoration:none;
-color:white;
-margin-left:30px;
-font-size:18px;
-transition:.3s;
-}
-
-.menu a:hover{
-color:#38bdf8;
-}
-
-.hero{
-height:80vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-}
-
-.flash{
-font-size:70px;
-font-weight:bold;
-animation:flash 1s infinite;
-}
-
-@keyframes flash{
-
-0%,100%{
-opacity:1;
-text-shadow:0 0 15px cyan;
-color:#00ffff;
-}
-
-50%{
-opacity:.2;
-}
-
-}
-
-.hero p{
-font-size:22px;
-width:70%;
-line-height:35px;
-}
-
-.buttons{
-margin-top:30px;
-}
-
-.buttons a{
-display:inline-block;
-text-decoration:none;
-padding:15px 35px;
-margin:10px;
-border-radius:40px;
-background:#38bdf8;
-color:white;
-font-size:18px;
-transition:.3s;
-}
-
-.buttons a:hover{
-background:#0284c7;
-transform:scale(1.08);
-}
-
-.features{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-padding:50px;
-}
-
-.card{
-background:rgba(255,255,255,.08);
-padding:25px;
-border-radius:12px;
-}
-
-.card:hover{
-background:rgba(255,255,255,.15);
-}
-
-footer{
-text-align:center;
-padding:20px;
-background:#111827;
-}
-
+body{margin:0;font-family:Arial;background:#0f172a;color:#fff;text-align:center}
+nav{background:#111827;padding:15px}
+nav a{color:#fff;text-decoration:none;margin:0 15px}
+nav a:hover{color:#38bdf8}
+.container{padding:80px 20px}
+h1{font-size:60px;color:#38bdf8;animation:flash 1s infinite}
+@keyframes flash{50%{opacity:.3}}
+.btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#38bdf8;color:#fff;text-decoration:none;border-radius:6px}
 </style>
-
 </head>
-
 <body>
 
 <nav>
-
-<div class="logo">Magesh</div>
-
-<div class="menu">
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
 <a href="contact.html">Contact</a>
-</div>
-
 </nav>
 
-<section class="hero">
-
-<h1 class="flash">Hello Magesh 👋</h1>
-
-<p>
-Welcome to my personal website where I showcase AI, Robotics, XR, Digital Twin, NVIDIA Omniverse and innovative technology solutions.
-</p>
-
-<div class="buttons">
-<a href="about.html">About Me</a>
-<a href="contact.html">Contact Me</a>
+<div class="container">
+<h1>Hello Magesh 👋</h1>
+<p>Welcome to my minimal portfolio website.</p>
+<a class="btn" href="about.html">Learn More</a>
 </div>
-
-</section>
-
-<section class="features">
-
-<div class="card">
-<h2>🤖 AI</h2>
-<p>LLMs, AI Agents, LangChain, LangGraph and RAG.</p>
-</div>
-
-<div class="card">
-<h2>🌐 Digital Twin</h2>
-<p>NVIDIA Omniverse, Isaac Sim and USD workflows.</p>
-</div>
-
-<div class="card">
-<h2>🥽 XR</h2>
-<p>AR, VR, MR and immersive experiences.</p>
-</div>
-
-<div class="card">
-<h2>🚀 Innovation</h2>
-<p>Building future-ready applications using modern technologies.</p>
-</div>
-
-</section>
-
-<footer>
-
-© 2026 Magesh
-
-</footer>
 
 </body>
 </html>
