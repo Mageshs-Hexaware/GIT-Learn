@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Magesh Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:.3s;
+}
+
+nav ul li:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.flash{
+    font-size:70px;
+    font-weight:bold;
+    animation:flash 1s infinite;
+}
+
+@keyframes flash{
+
+0%,100%{
+opacity:1;
+color:#00ffff;
+text-shadow:0 0 10px cyan,
+0 0 20px cyan,
+0 0 40px cyan;
+}
+
+50%{
+opacity:.2;
+color:white;
+}
+
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+    color:#d1d5db;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    font-size:18px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#0ea5e9;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    padding:30px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,.15);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    background:rgba(0,0,0,.25);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Magesh</h2>
+
+<ul>
+<li>Home</li>
+<li>Projects</li>
+<li>Services</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1 class="flash">Hello Mageee 👋</h1>
+
+<p>
+Welcome to your awesome website.
+Build AI • Robotics • XR • Omniverse • Innovation
+</p>
+
+<button onclick="showMessage()">
+Explore
+</button>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h3>🤖 AI</h3>
+<p>Create intelligent applications using LLMs, LangGraph, RAG, and AI Agents.</p>
+</div>
+
+<div class="card">
+<h3>🥽 XR</h3>
+<p>Develop immersive AR, VR, and Mixed Reality experiences.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Digital Twin</h3>
+<p>Build real-time digital twins using NVIDIA Omniverse and Isaac Sim.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Innovation</h3>
+<p>Prototype next-generation applications using modern technologies.</p>
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Magesh | Powered by HTML, CSS & JavaScript
+
+</footer>
+
+<script>
+
+function showMessage(){
+
+alert("Welcome Magesh! 🎉");
+
+}
+
+</script>
+
+</body>
+</html>
