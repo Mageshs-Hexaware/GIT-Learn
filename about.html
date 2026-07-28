@@ -2,12 +2,23 @@
 <html>
 <head>
 <title>About</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-body{margin:0;font-family:Arial;background:#0f172a;color:white;text-align:center}
-nav{background:#111827;padding:15px}
-nav a{color:white;text-decoration:none;margin:0 15px}
-.container{padding:80px 20px;max-width:700px;margin:auto}
-.card{background:#1e293b;padding:30px;border-radius:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#0f172a;color:#fff}
+nav{background:linear-gradient(90deg,#111827 0%,#1e293b 100%);padding:20px;display:flex;justify-content:center;gap:30px;box-shadow:0 4px 20px rgba(56,189,248,0.1);position:sticky;top:0;z-index:100}
+nav a{color:#e0e7ff;text-decoration:none;font-weight:500;transition:all 0.3s ease;position:relative;font-size:15px}
+nav a:hover{color:#38bdf8}
+nav a:after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:#38bdf8;transition:width 0.3s ease}
+nav a:hover:after{width:100%}
+.container{padding:60px 20px;max-width:900px;margin:auto}
+h1{font-size:48px;font-weight:700;margin-bottom:40px;text-align:center;background:linear-gradient(135deg,#38bdf8,#0ea5e9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:linear-gradient(135deg,#1e293b 0%,#0f172a 100%);padding:30px;border-radius:12px;border:1px solid rgba(56,189,248,0.2);transition:all 0.3s ease;cursor:pointer}
+.card:hover{transform:translateY(-8px);border-color:rgba(56,189,248,0.5);box-shadow:0 20px 40px rgba(56,189,248,0.15)}
+.card h2{color:#38bdf8;margin-bottom:15px;font-size:22px}
+.card p{color:#cbd5e1;line-height:1.7;margin-bottom:10px}
+.card-icon{font-size:40px;margin-bottom:15px}
 </style>
 </head>
 <body>
@@ -20,10 +31,32 @@ nav a{color:white;text-decoration:none;margin:0 15px}
 </nav>
 
 <div class="container">
-<div class="card">
 <h1>About Me</h1>
-<p>I enjoy building AI, XR, Robotics and Digital Twin applications.</p>
-<p>I love learning modern technologies and creating innovative products.</p>
+
+<div class="cards-grid">
+<div class="card">
+<div class="card-icon">🤖</div>
+<h2>AI & ML</h2>
+<p>Building intelligent systems using machine learning and artificial intelligence to solve complex problems and create smart applications.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🥽</div>
+<h2>XR/VR</h2>
+<p>Creating immersive extended reality experiences that blend the physical and digital worlds for innovative user interactions.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🤾</div>
+<h2>Robotics</h2>
+<p>Designing and implementing robotic systems that automate processes and interact intelligently with their environments.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🌐</div>
+<h2>Digital Twin</h2>
+<p>Developing digital replicas of physical systems for simulation, analysis, and optimization in real-time.</p>
+</div>
 </div>
 </div>
 
